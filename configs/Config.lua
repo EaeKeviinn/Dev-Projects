@@ -14,7 +14,7 @@ ReturnCoord = { vec3(156.99,-3211.75,7.03) } -- Return coordinates after deliver
 
 BlipCall = { vec3(156.99,-3211.75,7.03) } -- Blip where the job will be spotted
 TimeFinish = 900000 -- Time to finish the blip call (in milliseconds) [default 15 minutes]
-TimeToCall = 3000 -- Time to wait until a new call can be made (in milliseconds) [default 30 minutes]
+TimeToCall = 1800000 -- Time to wait until a new call can be made (in milliseconds) [default 30 minutes]
 Value = math.random(1200,2800) -- Value for each delivery
 FiscalNote = "contract" -- Item for finish the job
 CashItem = "dollars" -- Cash Item from Framework

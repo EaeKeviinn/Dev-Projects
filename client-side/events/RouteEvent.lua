@@ -20,10 +20,13 @@ AddEventHandler('dodotransportes:verifyNote',function(source,args,rawCommand)
     if not inroute then
         TriggerEvent("Notify","vermelho","Você não está em rota de entrega.", 5000)
     else
-        vSERVER.verifyNote()
-        vSERVER.stopService(source)
-        inroute = false
-        Selected = 0
-        RemoveBlip(blips)
+        if not vSERVER.verifyNote() then
+            return
+        else
+            vSERVER.stopService(source)
+            inroute = false
+            Selected = 0
+            RemoveBlip(blips)
+        end
     end
 end)
